@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">My Wallet</string>
+    <string name="total_saldo">Total Saldo</string>
+    <string name="pemasukan">Pemasukan</string>
+    <string name="pengeluaran">Pengeluaran</string>
+    <string name="transaksi_terakhir">Transaksi Terakhir</string>
+    <string name="lihat_semua">Lihat Semua</string>
+    <string name="tambah_transaksi">Tambah Transaksi</string>
+    <string name="judul">Judul</string>
+    <string name="nominal">Nominal</string>
+    <string name="tipe">Tipe</string>
+    <string name="simpan">Simpan Transaksi</string>
+    <string name="riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="isi_semua">Harap isi semua kolom</string>
+    <string name="tersimpan">Transaksi berhasil disimpan!</string>
+    <string name="kategori">Kategori</string>
+    <string name="makan">Makan</string>
+    <string name="transportasi">Transportasi</string>
+    <string name="belanja">Belanja</string>
+    <string name="gaji">Gaji</string>
+    <string name="hiburan">Hiburan</string>
+    <string name="lainnya">Lainnya</string>
+    <string name="hapus">Hapus</string>
+    <string name="detail_transaksi">Detail Transaksi</string>
+    <string name="update">Update Transaksi</string>
+    <string name="konfirmasi_hapus">Apakah Anda yakin ingin menghapus transaksi ini?</string>
+    <string name="ya">Ya</string>
+    <string name="tidak">Tidak</string>
+</resources>
